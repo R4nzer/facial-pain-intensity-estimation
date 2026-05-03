@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training outputs
+runs/
+output/
+wandb/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Data (large files - download UNBC-McMaster separately)
+UNBC-McMaster/
+
+# Jupyter
+.ipynb_checkpoints/

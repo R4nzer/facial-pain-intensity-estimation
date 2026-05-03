@@ -1,0 +1,55 @@
+# UNBC-McMaster Pain Intensity Estimation Configuration
+# Download: https://www.pitt.edu/~emotion/um-spread.htm
+
+dataset:
+  name: UNBC-McMaster
+  num_classes: 6
+  subjects:
+    - ll042
+    - jh043
+    - jl047
+    - aa048
+    - bm049
+    - dr052
+    - fn059
+    - ak064
+    - mg066
+    - bn080
+    - ch092
+    - tv095
+    - bg096
+    - gf097
+    - mg101
+    - jk103
+    - nm106
+    - hs107
+    - th108
+    - ib109
+    - jy115
+    - kz120
+    - vw121
+    - jh123
+    - dn124
+
+model:
+  num_classes: 6
+  image_size: 96
+  sequence_length: 16
+
+training:
+  epochs: 50
+  batch_size: 32
+  learning_rate: 5.0e-6
+  weight_decay: 0.001
+  optimizer: adam
+  scheduler:
+    step_size: 100
+    gamma: 0.5
+
+evaluation:
+  metrics:
+    - MAE
+    - MSE
+    - PCC
+    - ICC
+    - MMAE
